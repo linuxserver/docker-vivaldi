@@ -540,7 +540,7 @@ util-linux                      2.41.5-0+deb13u1                      deb
 vainfo                          2.22.0+ds1-2                          deb       
 vim-common                      2:9.1.1230-2+deb13u2                  deb       
 vim-tiny                        2:9.1.1230-2+deb13u2                  deb       
-vivaldi-stable                  8.3.4191.47-1                         deb       
+vivaldi-stable                  8.3.4191.55-1                         deb       
 vulkan-tools                    1.4.304.0+dfsg1-1                     deb       
 wget                            1.25.0-2                              deb       
 wl-clipboard                    2.2.1-2                               deb       
